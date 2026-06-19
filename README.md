@@ -38,16 +38,18 @@
             position: relative;
             overflow-x: hidden;
             
-            /* ใช้รูปภาพที่คุณปลาดุกส่งมาเป็นลวดลายพื้นหลังกระจายรอบทิศทาง */
+            /* แสดงรูปภาพน้องคุโรมิหลายๆ ตัวกระจายรอบหน้าจอ โดยรองรับทั้งชื่อไทยและรหัสเข้ารหัสบน GitHub */
             background-color: #d8c8f0;
             background-image: 
-                url("%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B5%E0%B8%99%E0%B8%84%E0%B8%B8%E0%B8%A3%E0%B8%B8%E0%B8%A1%E0%B8%B4.jpg"), /* การ์ตูนคุรุมิ.jpg */
-                url("images%20(1).jpg"), /* images (1).jpg */
+                url("%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B5%E0%B8%99%E0%B8%84%E0%B8%B5%E0%B8%A3%E0%B8%B5%E0%B8%A1%E0%B8%B4.jpg"), /* การ์ตูนคีรีมิ */
+                url("%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B5%E0%B8%99%E0%B8%84%E0%B8%B8%E0%B8%A3%E0%B8%B8%E0%B8%A1%E0%B8%B4.jpg"), /* การ์ตูนคุรุมิ */
+                url("การ์ตูนคุรุมิ.jpg"),
+                url("images%20(1).jpg"),
+                url("images (1).jpg"),
                 url("oEDD0pG0LAq79j6rAb1NJEb7yfeEIoAeAPR7CI~tplv-sdweummd6v-text-logo-v1_QGF1bW51Y2hzaG9w_q75.jpeg"),
                 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cg fill='%23bca5e3' fill-opacity='0.25'%3E%3Ccircle cx='80' cy='25' r='3'/%3E%3Ccircle cx='25' cy='75' r='4'/%3E%3Cpath d='M85,80 L90,85 L85,90 L80,85 Z'/%3E%3C/g%3E%3C/svg%3E");
             
-            /* จัดขนาดและการกระจายตัวของพื้นหลังแบบ Tile */
-            background-size: 280px, 240px, 320px, auto;
+            background-size: 280px, 280px, 280px, 240px, 240px, 320px, auto;
             background-repeat: repeat;
             background-position: top left, bottom right, center, center;
             background-attachment: fixed;
@@ -90,7 +92,6 @@
             box-shadow: 0 25px 60px rgba(110, 71, 181, 0.45);
         }
 
-        /* ดีไซน์หูคุโรมิสุดคิ้วท์ด้านบนการ์ด */
         .kuromi-ears {
             position: absolute;
             top: -45px;
@@ -123,7 +124,6 @@
             transform: rotate(15deg);
         }
 
-        /* ตราสัญลักษณ์กะโหลกสีชมพู */
         .kuromi-skull-badge {
             position: absolute;
             top: -20px;
@@ -179,7 +179,7 @@
             display: block;
         }
 
-        /* กรณีฉุกเฉินรูปไม่แสดง จะเปลี่ยนเป็นแมวสีม่วงน่ารัก */
+        /* อวาตาร์สำรองเมื่อไฟล์รูปโปรไฟล์แตกหรือไม่เจอรูปภาพ */
         .avatar-fallback {
             width: 100%;
             height: 100%;
@@ -346,7 +346,6 @@
 </head>
 <body>
 
-    <!-- เอฟเฟกต์ประกายระยิบระยับแบบลอยรอบๆ หน้าจอ -->
     <div class="sparkle" style="left: 10%; width: 8px; height: 8px; animation-delay: 0s;"></div>
     <div class="sparkle" style="left: 30%; width: 12px; height: 12px; animation-delay: 2s;"></div>
     <div class="sparkle" style="left: 70%; width: 10px; height: 10px; animation-delay: 4s;"></div>
